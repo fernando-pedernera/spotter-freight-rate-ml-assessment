@@ -1,0 +1,14 @@
+# Personal study phases, drafts, and intermediate artifacts
+phases/
+artifacts/
+freight-rate-ml-assessment-1-.pdf
+
+# Python & testing caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+catboost_info/
+.venv/
+venv/
+.DS_Store
+Thumbs.db
